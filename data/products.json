@@ -1,0 +1,18 @@
+{
+  "inventory": [
+    {"name": "Balık",     "x": 2,  "y": 3,  "wait_time": 25},
+    {"name": "Et",        "x": 13, "y": 5,  "wait_time": 20},
+    {"name": "Tavuk",     "x": 17, "y": 12, "wait_time": 18},
+    {"name": "Sarkuteri", "x": 3,  "y": 16, "wait_time": 12},
+    {"name": "Süt",       "x": 2,  "y": 10, "wait_time": 0},
+    {"name": "Ekmek",     "x": 18, "y": 2,  "wait_time": 0},
+    {"name": "Elma",      "x": 1,  "y": 15, "wait_time": 0},
+    {"name": "Peynir",    "x": 6,  "y": 15, "wait_time": 0},
+    {"name": "Yoğurt",    "x": 10, "y": 15, "wait_time": 0},
+    {"name": "Su",        "x": 18, "y": 10, "wait_time": 0},
+    {"name": "Meyve Suyu","x": 14, "y": 15, "wait_time": 0},
+    {"name": "Makarna",   "x": 9,  "y": 3,  "wait_time": 0},
+    {"name": "Pirinç",    "x": 15, "y": 16, "wait_time": 0},
+    {"name": "Domates",   "x": 7,  "y": 10, "wait_time": 0}
+  ]
+}
